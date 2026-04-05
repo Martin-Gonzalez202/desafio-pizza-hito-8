@@ -1,0 +1,172 @@
+
+#root {
+  width: 100%;
+  padding-inline: 1%;
+}
+.card {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  justify-content: space-between;
+  height: 600px;
+  text-align: center;
+  
+}
+.card img{
+  width: 100%;
+  height: 300px;
+}
+.card h2{
+  padding: 15px;
+}
+
+.read-the-docs {
+  color: #888;
+}
+
+.header{
+  display: flex;
+  background-image: url(./assets/imgs/Header.jpg);
+  width: 100%;
+  height: 200px;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background-size: cover;
+  background-position: center;
+  color: white;
+  margin-bottom: 40px;
+}
+
+.footer{
+  background-color: black;
+  color: white;
+  padding: 5px;
+  text-align: center;
+}
+
+.ingredientes p{
+  color: grey;
+}
+.botones-card{
+  display: flex;
+  justify-content: space-around;
+  padding-top: 10px;
+  padding-bottom: 15px;
+}
+.precios{
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+
+}
+.grilla{
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  width: 90%;
+  margin: auto;
+  gap: 20px;
+  margin-bottom: 40px;
+}
+.borde{
+  border-bottom: solid 1px gray;
+}
+.navbar{
+  display: flex;
+  justify-content: space-between;
+  background-color: black;
+  color: white;
+  padding-inline: 20px;
+  align-items: center;
+}
+.botones-izquierda{
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.form-register{
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 15px;
+  padding: 20px;
+  width: 30%;
+}
+.data-container{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 10px;
+}
+.list{
+  list-style-type: none;
+}
+.list-card{
+  list-style-type: none;
+  display: flex;
+  justify-content: space-between;
+  width: 30%;
+  margin: auto;
+  align-items: center;
+  padding-bottom: 5px;
+}
+.list-card p{
+  margin-bottom: 0;
+}
+.img-cart{
+  width: 50px;
+  height: 50px;
+}
+.cart-group{
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+.button-cart-pagar{
+  flex: auto;
+}
+.alineando-cart{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-bottom: 15px;
+}
+.carrito{
+  width: 100%;
+}
+.pizza-extended{
+  width: 40%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border: solid 1px grey;
+  margin:auto;  
+  padding: 20px;
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+.link-navbar{
+  text-decoration: none;
+  color: inherit;
+}
+.profile{
+  background-color: black;
+  color: white;
+  display: flex;
+  width: 30%;
+  flex-direction: column;
+  gap: 20px;
+  margin: auto;
+  align-items: center;
+  margin-top: 10px;
+  margin-bottom: 15px;
+  padding: 15px;
+}
+.notfound{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  margin: 50px;
+}
